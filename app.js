@@ -6,17 +6,6 @@ let produkToko = [
   { id: 4, nama: "Monitor", harga: 1000000, stok: 7 }
 ];
 
-// Fungsi untuk menampilkan daftar produk
-function tampilkanProduk() {
-  console.log("Daftar Produk Toko:");
-  produkToko.forEach((produk) => {
-    console.log(
-      `ID: ${produk.id}, Nama: ${produk.nama}, Harga: Rp${produk.harga.toLocaleString()}, Stok: ${produk.stok}`
-    );
-  });
-  console.log("----------------------------");
-}
-
 // Fungsi untuk menambahkan produk baru
 function tambahProduk(nama, harga, stok) {
 
@@ -45,6 +34,18 @@ function hapusProduk(id) {
   } else {
     console.log(`Produk dengan ID ${id} tidak ditemukan.`);
   }
+}
+
+
+// Fungsi untuk menampilkan daftar produk
+function tampilkanProduk() {
+  console.log("Daftar Produk Toko:");
+  produkToko.forEach((produk) => {
+    console.log(
+      `ID: ${produk.id}, Nama: ${produk.nama}, Harga: Rp${produk.harga.toLocaleString()}, Stok: ${produk.stok}`
+    );
+  });
+  console.log("----------------------------");
 }
 
 
