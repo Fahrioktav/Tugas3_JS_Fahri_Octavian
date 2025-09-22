@@ -3,7 +3,6 @@ let produkToko = [
   { id: 1, nama: "Laptop", harga: 7000000, stok: 5 },
   { id: 2, nama: "Mouse", harga: 200000, stok: 10 },
   { id: 3, nama: "Keyboard", harga: 350000, stok: 7 },
-  { id: 4, nama: "Monitor", harga: 1000000, stok: 7 }
 ];
 
 // Fungsi untuk menambahkan produk baru
